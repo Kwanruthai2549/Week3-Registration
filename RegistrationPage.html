@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,.1);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        fieldset {
+            margin-top: 20px;
+            padding: 15px;
+        }
+
+        .radio-group label {
+            display: inline-block;
+            margin-right: 20px;
+            font-weight: normal;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Student Registration Page</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+
+<h2>Registration Form</h2>
+
+<form action="#" method="post">
+
+    <label for="fullname">Full Name</label>
+    <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="Enter your full name"
+        required
+        minlength="3">
+
+    <label for="email">Email</label>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="example@email.com"
+        required>
+
+    <label for="phone">Phone Number</label>
+    <input
+        type="tel"
+        id="phone"
+        name="phone"
+        pattern="0[0-9]{9}"
+        title="Enter 10 digits starting with 0"
+        required>
+
+    <label for="age">Age</label>
+    <input
+        type="number"
+        id="age"
+        name="age"
+        min="18"
+        max="60"
+        required>
+
+    <label for="birthdate">Birth Date</label>
+    <input
+        type="date"
+        id="birthdate"
+        name="birthdate"
+        required>
+
+    <label for="department">Department</label>
+    <select id="department" name="department" required>
+        <option value="">-- Select Department --</option>
+        <option>Computer Science</option>
+        <option>Business Administration</option>
+        <option>Marketing</option>
+        <option>Information Technology</option>
+    </select>
+
+    <fieldset>
+
+        <legend>Gender</legend>
+
+        <div class="radio-group">
+
+            <label>
+                <input type="radio" name="gender" value="Male" required>
+                Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female">
+                Female
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Other">
+                Other
+            </label>
+
+        </div>
+
+    </fieldset>
+
+    <label for="message">Additional Information</label>
+
+    <textarea
+        id="message"
+        name="message"
+        rows="4"
+        placeholder="Write something..."></textarea>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Student Registration Page</p>
+</footer>
+
+</body>
+
+</html> 
+<!--
+AI Accessibility Reflection
+
+หลังจากตรวจสอบหน้าเว็บด้วย AI พบข้อเสนอแนะดังนี้
+
+1. เพิ่ม <label> ให้กับทุกช่องกรอกข้อมูลเพื่อให้ผู้ใช้งานและโปรแกรมอ่านหน้าจอเข้าใจข้อมูลได้ง่ายขึ้น
+2. ใช้ Semantic Tags ได้แก่ header, nav, main และ footer เพื่อให้โครงสร้างเว็บไซต์มีความชัดเจน
+3. เพิ่มการตรวจสอบข้อมูลด้วย required, type="email", pattern และ min/max เพื่อลดข้อผิดพลาดในการกรอกข้อมูล
+4. ตรวจสอบการใช้งานด้วยปุ่ม Tab เพื่อให้สามารถใช้งานผ่านแป้นพิมพ์ได้อย่างถูกต้อง
+5. เลือกใช้สีตัวอักษรและพื้นหลังที่มีความแตกต่างกัน เพื่อให้อ่านข้อมูลได้ง่าย
+
+สิ่งที่ได้ปรับปรุงตามคำแนะนำของ AI
+- เพิ่ม Label ให้ครบทุกช่องกรอกข้อมูล
+- เพิ่ม Fieldset และ Legend สำหรับการเลือกเพศ
+- เพิ่ม Validation ของข้อมูลก่อนส่งฟอร์ม
+- จัดโครงสร้างหน้าเว็บด้วย Semantic HTML
+- ตรวจสอบการเข้าถึงด้วยคีย์บอร์ดและปรับปรุงความสามารถในการใช้งาน
+-->
